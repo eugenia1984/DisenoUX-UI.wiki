@@ -10,7 +10,7 @@
 
 ### <img width="20" height="20" src="https://img.icons8.com/dusk/20/web-design.png" alt="web-design"/> Módulo 1 - [Aspectos básicos del diseño de la experiencia de usuario](https://github.com/eugenia1984/DisenoUX-UI/blob/main/disenio_ux_ui/01_aspectos_basicos_del_disenio_de_la_experiencia_de_usuario/README.md)
 
-- Semana 1: Introducción al diseño de la experiencia del usuario
+- [Semana 1](https://github.com/eugenia1984/DisenoUX-UI/blob/main/disenio_ux_ui/01_aspectos_basicos_del_disenio_de_la_experiencia_de_usuario/semana01.md: Introducción al diseño de la experiencia del usuario
 
 - Semana 2: Términos, herramientas y frameworks comunes en el diseño de UX
 
