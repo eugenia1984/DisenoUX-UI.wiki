@@ -12,7 +12,7 @@
 
 ---
 
-## <img width="40" height="40" src="https://img.icons8.com/dotty/40/web-design.png" alt="web-design"/> [Diseño UX UI - Google 2023(Coursera)](https://github.com/eugenia1984/DisenoUX-UI/tree/main/disenio_ux_ui)
+## [<img width="40" height="40" src="https://img.icons8.com/dotty/40/web-design.png" alt="web-design"/> Diseño UX UI - Google 2023(Coursera)](https://github.com/eugenia1984/DisenoUX-UI/tree/main/disenio_ux_ui)
 
 ## <img width="20" height="20" src="https://img.icons8.com/dotty/20/web-design.png" alt="web-design"/> Introducción
 
