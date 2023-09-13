@@ -1,15 +1,15 @@
-# :book: CURSOS DE UX UI :book:
+# <img width="48" height="48" src="https://img.icons8.com/color/48/slide-layout.png" alt="slide-layout"/> CURSOS DE UX UI - WIKI
 
 ---
 
-# :star:Codo a Codo - Diseño UX / UI:star:
+# <img width="48" height="48" src="https://img.icons8.com/color/48/slide-layout.png" alt="slide-layout"/> Codo a Codo - Diseño UX / UI
 
 En la capeta [**cac_ux_ui**](https://github.com/eugenia1984/DisenoUX-UI/tree/main/cac_ux_ui) está toda la teoría y prácticas realizadas en el curso **Diseño UX UI** de **Codo a Codo**.
 
 
-## 🚀 PLAN DE ESTUDIO  🚀
+## PLAN DE ESTUDIO  
 
-### :stars: MÓDULO I: Nociones de Diseño UX/UI
+###  MÓDULO I: Nociones de Diseño UX/UI
 
 **1) Diseño UX/UI - DCU**: Introducción al Diseño UX/UI ● Relación entre el diseño gráfico y el Diseño UX/UI ● Usabilidad ● Diseño Centrado en el Usuario ● Experiencias diseñadas y accidentales
 
@@ -21,21 +21,28 @@ En la capeta [**cac_ux_ui**](https://github.com/eugenia1984/DisenoUX-UI/tree/mai
 
 **5) Técnicas para contar historias**:  POV ● Storytelling ● Storyboard ● Elevator Pitch 
 
-### :stars: MÓDULO II: Arquitectura de la información
+---
+
+### MÓDULO II: Arquitectura de la información
 
 **1) Estructuras**:  Cardsorting y resultados ● Mapa de sitio ● Task flow ● Happy path ● User flow
 
-### :stars: MÓDULO III: Prototipado y Pruebas de Usabilidad
+---
+
+### MÓDULO III: Prototipado y Pruebas de Usabilidad
 
 **1) Software Figma**:  Prototipo a mano y Digital. ● Patrones de Diseño ● Prototipo Funcional ● Pruebas de Usabilidad y Métricas ● Atomic Design ● Aplicación de Grillas ● Guidelines (Android y IOS) ● Ui Kit ● Motion ● Accesibilidad
 
-### :stars: MÓDULO IV: Proyecto Final y Exposiciones
+---
+
+###  MÓDULO IV: Proyecto Final y Exposiciones
 
 **1) Reporte UX y Portfolio**:  Presentación del trabajo grupal (Desarrollo de habilidades blandas) ● Presentación correcta de la investigación y los estudios de validación de hipótesis ● Desarrollo de la temática y correcta redacción de los descubrimientos y conclusiones ● Presentación de estructuras del sitio por medio de diagramas ● Presentación de los wireframes y su evolución (Cambios de Fidelidad y uso de mockups) ● Presentación del prototipo funcional en alta fidelidad 
 
 ---
+---
 
-# :star:Diseño UX UI - Google 2023(Coursera):star: 
+# :<img width="48" height="48" src="https://img.icons8.com/color/48/slide-layout.png" alt="slide-layout"/> Diseño UX UI - Google 2023(Coursera)
 
 En la carpeta [**disenio_ux_ui**](https://github.com/eugenia1984/DisenoUX-UI/tree/main/disenio_ux_ui) está toda la teoría.
 
@@ -53,7 +60,7 @@ En la carpeta [**disenio_ux_ui**](https://github.com/eugenia1984/DisenoUX-UI/tre
 
 Human Computer Interaction | Eesearch and Design | User Experience | Business Psychology | Communication | Entrepreneurship | Leadership and Management | Design and Product | Problem Solving | Marketing | Adaptability | Brand Management | Business Communication | Collaboration | Computer | Graphic Techniques | Computer Graphics | Finance | Operating Systems | Planning | Risk Management | Sales | Social Media | Strategy | Strategy and Operations | Supply Chain and Logistics | Theoretical Computer Science | Web Development
 
-## 🚀 PLAN DE ESTUDIO 🚀
+##  PLAN DE ESTUDIO 
 
 - [**Aspectos básicos del diseño de la experiencia de usuario**](https://github.com/eugenia1984/DisenoUX-UI/tree/main/disenio_ux_ui/01_aspectos_basicos_del_disenio_de_la_experiencia_de_usuario): identificar algunas de las responsabilidades laborales más comunes de los diseñadores de UX de nivel básico | Comprender algunos conceptos básicos del diseño de UX, como el diseño centrado en el usuario, el proceso de diseño, la accesibilidad, etc. | Explicar por qué los sprints de diseño son una parte importante y útil del trabajo de un diseñador de UX. | Empezar a crear un portfolio en línea donde puedas mostrar tus próximos trabajos.
 
@@ -70,10 +77,11 @@ Human Computer Interaction | Eesearch and Design | User Experience | Business Ps
 - **Diseñar una experiencia del usuario de una iniciativa de interés público y prepararse para el trabajo**: Aplicar cada paso del proceso de diseño de UX para crear un proyecto de portfolio centrado en una iniciativa de interés público | Desarrollar esquemas de páginas, maquetas y prototipos de alta y baja fidelidad para una aplicación móvil dedicada y un sitio web adaptable | Prepararse a fin de tener éxito en una entrevista para un trabajo de diseño de UX de nivel básico | Determinar si trabajar de manera independiente en proyectos de diseño es adecuado para ti
 
 ---
+---
 
-# :star:PoloticMisiones Introduccion a Diseño UX / UI:star:
+# <img width="48" height="48" src="https://img.icons8.com/color/48/slide-layout.png" alt="slide-layout"/> PoloticMisiones Introduccion a Diseño UX / UI
 
-## 🚀 PLAN DE ESTUDIO 🚀
+##  PLAN DE ESTUDIO 
 
 Para las personas que deseen aprender los fundamentos básicos de ambas disciplinas, comprender el proceso y las distintas etapas para el desarrollo de un producto digital. 
 
@@ -105,7 +113,7 @@ Al finalizar el curso, el estudiante contará con los conocimientos básicos par
 
 ---
 
-# :star:Open Bootcamp de UX UI:star: 
+#  <img width="48" height="48" src="https://img.icons8.com/color/48/slide-layout.png" alt="slide-layout"/> Open Bootcamp de UX UI
 
 En la carpeta [**open_bootcamp_ux_ui**](https://github.com/eugenia1984/DisenoUX-UI/tree/main/open_bootcamp_ux_ui) esta toda la teoría y práctica vista, en el curso de **UX UI**.
 
@@ -114,7 +122,7 @@ Haciendo click [en este link al **Design Journal** de Notion](https://therapeuti
 
 ---
 
-# :star:Cursos de LinkedIn Learning:star:
+# <img width="48" height="48" src="https://img.icons8.com/color/48/slide-layout.png" alt="slide-layout"/> Cursos de LinkedIn Learning
 
 - [**Experiencia de usuario ux avanzado**](https://github.com/eugenia1984/DisenoUX-UI/tree/main/experiencia_de_usuario_ux_avanzado)
 
@@ -133,7 +141,7 @@ Haciendo click [en este link al **Design Journal** de Notion](https://therapeuti
 ---
 
 
-## Por favor: 🎁
+## Por favor: 
 
 * Comparte este proyecto con otros 📢
 
